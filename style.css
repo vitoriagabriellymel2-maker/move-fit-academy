@@ -1,0 +1,346 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #efefef;
+  color: #222;
+}
+
+/* TOPO */
+.topo {
+  background: #173d93;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 26px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 2.1rem;
+  font-weight: bold;
+  font-family: Georgia, serif;
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.menu a:hover {
+  color: #9fe870;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 330px;
+}
+
+.hero-esquerda,
+.hero-direita {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-esquerda {
+  background-image: url("https://images.unsplash.com/photo-1594737625785-a6cbdabd333c");
+}
+
+.hero-direita {
+  background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+}
+
+.escurecer {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.hero-texto {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-texto h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #111;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+.hero-texto span {
+  color: #39b83a;
+}
+
+.hero-texto button {
+  margin-top: 20px;
+  background: #6dbb32;
+  color: white;
+  border: 2px solid #5b9f29;
+  padding: 12px 28px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero-texto button:hover {
+  background: #5da42b;
+}
+
+/* SOBRE */
+.sobre-secao {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  background: white;
+  margin: 40px 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sobre-texto {
+  background: #b56514;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sobre-texto h2 {
+  font-size: 2rem;
+  margin-bottom: 18px;
+  font-family: Georgia, serif;
+}
+
+.sobre-texto p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.sobre-imagem {
+  min-height: 320px;
+  background-image: url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+  background-size: cover;
+  background-position: center;
+}
+
+/* TÍTULOS */
+.titulo-secao {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.titulo-secao h2 {
+  font-size: 2rem;
+  color: #173d93;
+  margin-bottom: 10px;
+  font-family: Georgia, serif;
+}
+
+.titulo-secao p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* PLANOS */
+.planos-secao {
+  padding: 30px 20px 10px;
+}
+
+.planos {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.plano {
+  background: #dadade;
+  width: 260px;
+  text-align: center;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.plano h3 {
+  background: #cfd1d6;
+  padding: 16px 10px;
+  font-size: 1.1rem;
+}
+
+.plano p {
+  padding: 18px 10px 14px;
+  font-weight: bold;
+  color: #4a4a4a;
+  min-height: 55px;
+}
+
+.plano button {
+  margin-bottom: 16px;
+  background: #4b5563;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.plano button:hover {
+  background: #374151;
+}
+
+/* REDES */
+.redes {
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.redes p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.icons a {
+  text-decoration: none;
+}
+
+.icons i {
+  font-size: 2rem;
+}
+
+.fa-instagram {
+  color: #e1306c;
+}
+
+.fa-whatsapp {
+  color: #25d366;
+}
+
+.fa-tiktok {
+  color: black;
+}
+
+/* CONTATO */
+.contato {
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.contato h2 {
+  color: #173d93;
+  font-size: 1.9rem;
+  font-family: Georgia, serif;
+  margin-bottom: 14px;
+}
+
+#formContato {
+  background: #dddddf;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+  border-radius: 6px;
+}
+
+#formContato input {
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+  width: 100%;
+}
+
+#formContato button {
+  background: #3f7ad8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#formContato button:hover {
+  background: #2f68c2;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .sobre-secao {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 380px;
+  }
+
+  .hero-direita {
+    display: none;
+  }
+
+  .hero-texto h2 {
+    font-size: 2rem;
+  }
+
+  #formContato {
+    grid-template-columns: 1fr;
+  }
+
+  .contato h2 {
+    text-align: left;
+  }
+}
